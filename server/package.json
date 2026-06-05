@@ -1,0 +1,26 @@
+{
+  "name": "qr-tagging-server",
+  "version": "1.0.0",
+  "description": "QR Code Tagging System - Backend API",
+  "main": "server.prod.js",
+  "scripts": {
+    "start": "node server.prod.js",
+    "dev": "nodemon server.js",
+    "dev:prod": "nodemon server.prod.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.24.0",
+    "qrcode": "^1.5.4",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
